@@ -1,0 +1,20 @@
+{
+    "renderingHosts": {
+      "DevEditingHost": {
+        "path": ".",
+        "nodeVersion": "22.17.1",
+        "jssDeploymentSecret": "allyourbasearebelongtous",
+        "enabled": true,
+        "type": "sxa",
+        "lintCommand": "lint",
+        "startCommand": "start:production",
+        "buildCommand": "build",
+        "runCommand": "next:start"
+      }
+    },
+    "postActions": {
+      "actions": {
+      }
+    }
+  }
+  
